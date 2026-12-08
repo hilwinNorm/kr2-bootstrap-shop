@@ -5,3 +5,12 @@ body {
 .placeholder-box {
   min-height: 240px;
 }
+
+/* Временные блоки вместо изображений товаров. */
+.product-placeholder {
+  min-height: 180px;
+}
+
+.product-detail-placeholder {
+  min-height: 320px;
+}
